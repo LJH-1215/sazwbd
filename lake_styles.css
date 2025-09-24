@@ -1,0 +1,187 @@
+﻿@charset "UTF-8";
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   Great Lakescape Lodge Style Sheet
+   Author: [Jiaheng Liu]
+   Date: [2025/9/27]
+   Filename: lake_styles.css
+*/
+@charset "UTF-8";
+@font-face {
+    font-family: 'NatureFont';
+    src: url('nature-font.woff') format('woff'),
+         url('nature-font.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Open+Sans:wght@300;400;600&display=swap');
+body {
+    font-family: 'NatureFont', 'Open Sans', Arial, sans-serif;
+    background-color: #FF3333;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+#leftcol, #rightcol, header, footer {
+    background-color: white;
+}
+header {
+    background-color: #2E8B57;
+    color: white;
+}
+nav ul {
+    background-color: darkgreen;
+}
+blockquote {
+    background-color: rgba(46, 139, 87, 0.1);
+    border-left: 4px solid hsla(120, 100%, 25%, 0.5);
+    padding: 15px;
+    margin: 20px 0;
+}
+header nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+}
+nav > ul > li > a {
+    font-weight: bold;
+}
+#leftcol {
+    background-color: #fff;
+    padding: 20px;
+}
+#rightcol {
+    background-color: #f9f9f9;
+}
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+nav ul li {
+    padding-left: 0;
+    margin-bottom: 10px;
+}
+nav ul li::before {
+    content: "🌿 ";
+    margin-right: 8px;
+    color: #2E8B57;
+}
+a:hover {
+    color: #FFD700;
+    text-decoration: underline;
+}
+li:first-child {
+    font-weight: bold;
+}
+h1::after {
+    content: " 🌲";
+    color: #2E8B57;
+}
+blockquote::before {
+    content: "「";
+    font-size: 2em;
+    color: #2E8B57;
+    margin-right: 10px;
+}
+blockquote::after {
+    content: "」";
+    font-size: 2em;
+    color: #2E8B57;
+    margin-left: 10px;
+}
+section {
+    padding: 20px;
+    margin: 10px 0;
+}
+aside {
+    padding: 15px;
+    margin: 15px 0;
+    background-color: #f0f8ff;
+}
+footer {
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #2E8B57;
+    color: white;
+    text-align: center;
+}
+.note-item {
+    position: relative;
+    padding-left: 25px;
+}
+.note-item::before {
+    content: "📌 ";
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+.external-link {
+    position: relative;
+    padding-right: 15px;
+}
+.external-link::after {
+    content: " ↗";
+    color: #0066cc;
+    font-size: 0.8em;
+    position: absolute;
+    right: 0;
+}
+body > header > nav > ul {
+    display: flex !important;
+    justify-content: space-around;
+    padding: 15px 0;
+    margin: 0;
+    list-style: none;
+    width: 100%;
+}
+body > header > nav > ul > li {
+    display: block !important;
+    text-align: center;
+    flex: 1;
+}
+body > header > nav > ul > li > a {
+    display: block;
+    padding: 10px 15px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+#leftcol {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+#rightcol nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+@media (max-width: 768px) {
+    body > header > nav > ul {
+        flex-direction: column;
+    }
+}
+h1, h2 {
+    color: #2E8B57;
+    margin-bottom: 15px;
+}
+h1 {
+    border-bottom: 2px solid #2E8B57;
+    padding-bottom: 10px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+cite {
+    font-style: italic;
+    color: #666;
+}
+footer {
+    font-size: 0.9em;
+    border-top: 3px solid #2E8B57;
+}
